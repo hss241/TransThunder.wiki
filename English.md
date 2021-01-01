@@ -14,7 +14,7 @@
 1. Rewrite transthunder.ini's browse to True
 2. Write the port number in the transthunder.ini's flask and websocket ( Usually no problem without rewriting )
 3. Write an IP address in the transthunder.ini's host ( Only access to this IP address is allowed )
-4. Enter the IP address and port number of the PC on which this software is running into your browser
+4. Enter the IP address and port number of the PC on which this software is running into your browser  
     Example ) http://localhost:10101/
 5. It shows up just like the console!
 
