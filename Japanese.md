@@ -1,6 +1,3 @@
-### ダウンロード  
-[https://github.com/hss241/TransThunder/releases/download/v3.3.0/TransThunder.exe](https://github.com/hss241/TransThunder/releases/download/v3.3.0/TransThunder.exe)
-
 ### 使い方(日本語)
 1. TransThunder.exeを起動する
 2. 同階層に生成されるtransthunder.iniのlangに、翻訳先の言語を書く(他言語を日本語に翻訳するならenをjaに変える)
