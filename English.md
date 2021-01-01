@@ -21,7 +21,7 @@
   - You need to install Firefox (79.0) or Chrome (84.0.4147.30) or above version
     - Firefox takes precedence
     - Unsupported languages will still be translated as before
-
+---
 ### Translated
 - Other languages
 
