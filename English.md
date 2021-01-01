@@ -1,5 +1,3 @@
-### Download
-[https://github.com/hss241/TransThunder/releases/download/v3.3.0/TransThunder.exe](https://github.com/hss241/TransThunder/releases/download/v3.3.0/TransThunder.exe)
 ### How to use ( English )  
 1. Start TransThunder.exe
 2. Write the target language in the transthunder.ini's lang, which is generated in the same directory ( If you want to translate other languages to Japanese, change en to ja )
