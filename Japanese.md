@@ -1,10 +1,13 @@
-## WarThunderでの戦闘中のチャットを翻訳するソフトです  
+### ダウンロード  
+[https://github.com/hss241/TransThunder/releases/download/v3.3.0/TransThunder.exe](https://github.com/hss241/TransThunder/releases/download/v3.3.0/TransThunder.exe)
+
 ### 使い方(日本語)
 1. TransThunder.exeを起動する
 2. 同階層に生成されるtransthunder.iniのlangに、翻訳先の言語を書く(他言語を日本語に翻訳するならenをjaに変える)
 3. 翻訳先言語を変更したら、再起動する
 4. 戦闘中のチャットが翻訳されてコンソールに出てくる！
 
+---
 ### 翻訳の有無にかかわらず、チャットを受信した時にビープ音を鳴らす
 1. transthunder.iniのbeepをTrueに書き換える
 
